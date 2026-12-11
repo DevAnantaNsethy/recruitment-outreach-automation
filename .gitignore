@@ -1,0 +1,13 @@
+.env
+session.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+scratch/
+*.log
+client_config.py
+clients/
+*.csv
+analytics_report.html
+
